@@ -1,5 +1,8 @@
 echo "Login Requirements
-1. Username
 2. Password
 3. Forgot Password
 4. Remember Me" > login.txt
+
+
+
+
